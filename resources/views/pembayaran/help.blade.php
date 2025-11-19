@@ -11,7 +11,8 @@
 
     <style>
         body {
-            background: linear-gradient(to bottom right, #326ac4ff, #262878ff);
+            background: #9fcdf6ff;
+            font-family: 'Poppins', sans-serif;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             animation: fadeIn 0.6s ease-out;
         }
@@ -22,8 +23,8 @@
         }
 
         .navbar {
-            background-color: #03204aff;
-            box-shadow: 0 2px 10px rgba(235, 229, 229, 0.15);
+            background: linear-gradient(90deg, #213647ff, #00B7FF);
+            padding: 12px 0;
         }
 
         .navbar-brand, .nav-link {

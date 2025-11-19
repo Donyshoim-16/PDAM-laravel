@@ -11,21 +11,23 @@
   <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
 
   <style>
-    body {
-      background: linear-gradient(to bottom right, #012154ff, #5159f2ff);
+        body {
+            background: #9fcdf6ff;
+            font-family: 'Poppins', sans-serif;
+        
       font-family: 'Segoe UI', Tahoma, sans-serif;
       animation: fadeIn 0.5s ease-out;
-    }
+  }
 
     @keyframes fadeIn {
       from { opacity: 0; transform: translateY(10px); }
       to { opacity: 1; transform: translateY(0); }
     }
 
-    .navbar {
-      background-color: #2c60aeff;
-      box-shadow: 0 2px 10px rgba(8, 62, 148, 0.15);
-    }
+   .navbar {
+            background: linear-gradient(90deg, #213647ff, #00B7FF);
+            padding: 12px 0;
+        }
 
     .navbar a { color: aqua !important; font-weight: 500; }
 
@@ -54,13 +56,13 @@
     }
 
     footer {
-      margin-top: 60px;
-      padding: 15px 0;
-      background: #0d6efd;
-      color: white;
-      text-align: center;
-      box-shadow: 0 -3px 10px rgba(0,0,0,0.1);
-    }
+            padding: 15px;
+            background: #224e72ff;
+            color: white;
+            margin-top: 40px;
+            border-top-left-radius: 20px;
+            border-top-right-radius: 20px;
+        }
   </style>
 
 </head>
@@ -172,10 +174,11 @@
 
 
 <!-- FOOTER -->
-<footer>
-  <p>&copy; 2025 PDAM Online — Universitas Islam Negeri Sultan Thaha Saifuddin Jambi</p>
+<footer class="text-center mt-5">
+    <p>&copy; 2025 PDAM Online — Universitas Islam Negeri Sultan Thaha Saifuddin Jambi</p>
 </footer>
 
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 
 </body>
 </html>

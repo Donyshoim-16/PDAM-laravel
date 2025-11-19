@@ -7,11 +7,10 @@
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
 
-   <style>
-
-        /* Background biru soft */
+<style>
         body {
-            background: linear-gradient(to bottom right, #3b57d3ff, #1e2338ff);
+            background: #6688a5ff;
+            font-family: 'Poppins', sans-serif;
         }
 
         /* Card putih clean */

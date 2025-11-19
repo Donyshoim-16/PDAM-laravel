@@ -23,9 +23,9 @@
             to { opacity: 1; transform: translateY(0); }
         }
 
-        .navbar {
-            background: #2d5a9eff;
-            box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+           .navbar {
+            background: linear-gradient(90deg, #213647ff, #00B7FF);
+            padding: 12px 0;
         }
 
         .navbar-brand, .nav-link {
@@ -48,12 +48,13 @@
             box-shadow: 0 6px 20px rgba(0,0,0,0.15);
         }
 
-        footer {
-            background: #0e3f88ff;
+footer {
+            padding: 15px;
+            background: #224e72ff;
             color: white;
-            padding: 15px 0;
-            margin-top: 60px;
-            box-shadow: 0 -3px 10px rgba(0,0,0,0.1);
+            margin-top: 40px;
+            border-top-left-radius: 20px;
+            border-top-right-radius: 20px;
         }
 
         .list-group-item {
